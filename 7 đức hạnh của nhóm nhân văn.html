@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khám phá 7 đức hạnh của con người: nguồn gốc, ý nghĩa, nhân vật tiêu biểu, tiêu chí, cách rèn luyện và bài tự đánh giá.">
+<title>SEVEN VIRTUES — Hành trình hoàn thiện bản thân</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+:root{--bg:#090b10;--panel:#121720;--panel2:#171e29;--gold:#d9b76e;--gold2:#f0d89d;--ink:#eee9df;--muted:#a7a9ae;--line:#ffffff18;--green:#a9c9a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#20202a 0%,var(--bg) 55%);color:var(--ink);font-family:'Be Vietnam Pro','Arial',sans-serif;line-height:1.7;font-kerning:normal}
+button{font:inherit}.topbar{height:76px;position:sticky;top:0;z-index:20;background:#090b10eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,76px)}
+.brand{font:600 18px 'Be Vietnam Pro',serif;letter-spacing:3px;color:var(--gold)}.brand small{display:block;font:9px 'Be Vietnam Pro';letter-spacing:3px;color:#aaa;margin-top:-3px}
+.menu{display:flex;gap:8px;flex-wrap:wrap}.menu button{border:0;background:transparent;color:#c3c3c3;padding:10px 12px;cursor:pointer;font-size:12px;letter-spacing:.5px;border-bottom:1px solid transparent}.menu button:hover,.menu button.active{color:var(--gold2);border-color:var(--gold)}
+main{min-height:80vh}.page{display:none;max-width:1200px;margin:auto;padding:70px clamp(18px,5vw,70px) 90px;animation:fade .35s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{text-align:center;padding:80px 20px 70px;position:relative}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:5px;text-transform:uppercase}.hero h1{font:500 clamp(40px,7vw,78px)/1.15 'Be Vietnam Pro',serif;letter-spacing:3px;margin:20px 0}.hero h1 span{display:block;color:var(--gold)}.hero p{max-width:760px;margin:0 auto;color:var(--muted);font-size:15px}.ornament{color:var(--gold);font-size:28px;margin:22px}
+h2.section-title{font:500 clamp(28px,4vw,43px) 'Be Vietnam Pro',serif;text-align:center;margin:0 0 12px} .lead{text-align:center;color:var(--muted);max-width:780px;margin:0 auto 42px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.virtue-card,.panel,.person,.criterion,.step,.question{background:linear-gradient(145deg,#171e29,#10151d);border:1px solid var(--line);border-radius:12px}.virtue-card{padding:24px;cursor:pointer;transition:.25s}.virtue-card:hover{transform:translateY(-5px);border-color:#d9b76e88;box-shadow:0 18px 40px #0005}.virtue-card .num{font:34px 'Be Vietnam Pro';color:#8c7447}.virtue-card .symbol{font-size:26px;color:var(--gold);margin:8px 0}.virtue-card h3,.person h3{font:500 20px 'Be Vietnam Pro';color:var(--gold2);margin:5px 0}.virtue-card .latin{font-size:10px;letter-spacing:2px;color:#9b9da4}.virtue-card p{font-size:13px;color:var(--muted);margin-bottom:0}
+.section-head{margin:55px 0 25px;display:flex;align-items:end;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:14px}.section-head h3{font:500 24px 'Be Vietnam Pro';margin:0}.section-head span{color:var(--gold);font-size:11px;letter-spacing:2px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{padding:25px}.panel h3{font:500 19px 'Be Vietnam Pro';color:var(--gold);margin:0 0 12px}.panel p,.panel li{font-size:13px;color:#c0c2c6}.panel ul{padding-left:20px}.note{border-left:3px solid var(--gold);padding:14px 18px;background:#d9b76e0d;color:#c9c3b6;font-size:13px;margin:24px 0}
+.filterbar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:25px 0 30px}.filterbar button,.action{border:1px solid #806b43;background:transparent;color:var(--gold2);border-radius:30px;padding:9px 15px;cursor:pointer;font-size:12px}.filterbar button.active,.filterbar button:hover,.action:hover{background:var(--gold);color:#111}.people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.person{padding:20px;overflow:hidden}.person .image-fallback{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:#bda36f;font-size:12px}.person .person-photo{width:100%;height:230px;object-fit:cover;object-position:center 25%;border-radius:9px;margin:0 0 15px;border:1px solid #d9b76e55;background:#0b0e14;display:block}.person .photo-credit{display:block;font-size:10px;color:#8f9299;margin-top:9px}.person .photo-credit a{color:#bda36f;text-decoration:none}.person .photo-credit a:hover{text-decoration:underline}.person .virtue-tag{font-size:10px;color:var(--gold);letter-spacing:1.5px}.person h3{font-size:17px}.person p{font-size:12px;color:#b7bac0;margin:8px 0 0}.person .life{color:#e2d8c4}
+.criteria-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.criterion{padding:22px}.criterion h3{font:500 18px 'Be Vietnam Pro';color:var(--gold);margin:0 0 12px}.criterion li{font-size:13px;color:#c1c3c7;margin:7px 0}.steps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.step{padding:22px;display:flex;gap:15px}.step .n{font:30px 'Be Vietnam Pro';color:var(--gold)}.step h3{font:500 17px 'Be Vietnam Pro';margin:0 0 7px;color:var(--gold2)}.step p{font-size:13px;color:#b8bbc0;margin:0}
+.quiz-intro{max-width:820px;margin:auto}.quiz-progress{height:6px;background:#ffffff17;border-radius:9px;overflow:hidden;margin:20px 0 28px}.quiz-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#98763d,var(--gold2));transition:.3s}.quiz-list{display:grid;gap:13px}.question{padding:19px}.question h3{font-size:14px;font-weight:500;margin:0 0 13px}.answers{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.answers label{font-size:11px;color:#c5c5c5;border:1px solid var(--line);padding:9px 5px;border-radius:7px;text-align:center;cursor:pointer}.answers input{accent-color:var(--gold);margin-right:4px}.answers label:has(input:checked){border-color:var(--gold);background:#d9b76e19;color:var(--gold2)}
+.quiz-actions{display:flex;gap:12px;justify-content:center;margin:28px 0}.primary{background:var(--gold);color:#111;border:0;border-radius:30px;padding:12px 25px;font-weight:600;cursor:pointer}.secondary{background:transparent;color:var(--gold);border:1px solid var(--gold);border-radius:30px;padding:11px 23px;cursor:pointer}.result{display:none;margin-top:30px}.result.show{display:block}.result-head{text-align:center;padding:25px}.result-head h3{font:500 28px 'Be Vietnam Pro';color:var(--gold2)}.score-row{display:grid;grid-template-columns:145px 1fr 48px;gap:12px;align-items:center;margin:14px 0;font-size:12px}.bar{height:9px;background:#ffffff18;border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#94723b,#efd79c);border-radius:20px}.score-row b{color:var(--gold2)}.result-note{font-size:13px;color:var(--muted);text-align:center;max-width:700px;margin:20px auto}
+footer{text-align:center;padding:35px 20px;border-top:1px solid var(--line);font-size:10px;letter-spacing:2px;color:#888}footer strong{color:var(--gold);font-weight:500}
+@media(max-width:850px){.grid,.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topbar{height:auto;min-height:70px;align-items:flex-start;padding-top:14px;padding-bottom:12px;gap:12px;flex-direction:column}.menu{width:100%;overflow-x:auto;flex-wrap:nowrap}.menu button{white-space:nowrap}.page{padding-top:45px}}
+@media(max-width:580px){.grid,.people-grid,.two-col,.criteria-grid,.steps-grid{grid-template-columns:1fr}.answers{grid-template-columns:1fr 1fr}.score-row{grid-template-columns:100px 1fr 38px}.hero{padding-top:55px}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">SEVEN VIRTUES<small>HÀNH TRÌNH HOÀN THIỆN BẢN THÂN</small></div>
+  <nav class="menu" aria-label="Điều hướng chính">
+    <button class="active" data-page="p1">01 · Giới thiệu</button>
+    <button data-page="p2">02 · Vĩ nhân</button>
+    <button data-page="p3">03 · Tiêu chí</button>
+    <button data-page="p4">04 · Rèn luyện</button>
+    <button data-page="p5">05 · Bài test</button>
+  </nav>
+</header>
+<main>
+<section class="page active" id="p1">
+  <div class="hero">
+    <div class="eyebrow">The seven virtues of humanity</div>
+    <h1>BẢY ĐỨC HẠNH <span>CỦA LOÀI NGƯỜI</span></h1>
+    <div class="ornament">✧ ── ✦ ── ✧</div>
+    <p>Đức hạnh không phải phẩm chất tự nhiên mà ai đó sở hữu trọn vẹn từ khi sinh ra. Đó là những lựa chọn được lặp lại mỗi ngày — biết yêu thương, tự chủ, kiên trì, nhẫn nại và sống có trách nhiệm.</p>
+  </div>
+  <h2 class="section-title">Bảy phẩm chất nền tảng</h2>
+  <p class="lead">Trong truyền thống đạo đức phương Tây, “bảy đức hạnh” thường được trình bày như những phẩm chất đối trọng với bảy mối tội đầu. Danh sách dưới đây sử dụng cách gọi phổ biến: khiết tịnh, tiết độ, bác ái, siêng năng, nhân hậu, nhẫn nại và khiêm nhường.</p>
+  <div class="grid" id="virtueCards"></div>
+  <div class="section-head"><h3>Nguồn gốc và ý nghĩa chung</h3><span>AN OVERVIEW</span></div>
+  <div class="two-col">
+    <article class="panel"><h3>Tiểu sử của khái niệm</h3><p>Khái niệm các đức hạnh có lịch sử lâu đời trong triết học Hy Lạp, tư tưởng La Mã và truyền thống tôn giáo. Plato và Aristotle bàn về phẩm chất tốt đẹp, thói quen và đời sống có lý trí. Trong Kitô giáo thời kỳ đầu và Trung cổ, các phẩm chất đạo đức được hệ thống hóa thành những nhóm đức hạnh, trong đó có bốn đức hạnh trụ cột và ba đức hạnh đối thần. Cách gọi “bảy đức hạnh đối trọng bảy mối tội đầu” phát triển trong truyền thống Kitô giáo Trung cổ.</p></article>
+    <article class="panel"><h3>Ý nghĩa đối với con người</h3><p>Bảy đức hạnh là một khung tham chiếu để suy ngẫm về cách ta đối xử với bản thân và cộng đồng. Chúng không phải thang đo tuyệt đối để phán xét người khác. Mỗi người có thể tiến bộ bằng cách nhận ra điểm mạnh, nhìn thẳng vào hạn chế và kiên trì biến điều tốt thành thói quen.</p></article>
+  </div>
+  <div class="note"><strong>Lưu ý:</strong> Đây là cách trình bày mang tính giáo dục và tham khảo. Một số truyền thống có cách phân loại hoặc dịch thuật khác nhau; “khiết tịnh” cũng có thể được hiểu rộng hơn là sự trong sạch trong ý định và khả năng làm chủ bản thân.</div>
+</section>
+
+<section class="page" id="p2">
+  <h2 class="section-title">Những tấm gương truyền cảm hứng</h2>
+  <p class="lead">Mỗi đức hạnh được giới thiệu qua một nhân vật tiêu biểu, kèm hình ảnh và tóm tắt tiểu sử. Đây là sự liên hệ để học hỏi, không phải khẳng định rằng họ hoàn hảo hay chỉ đại diện cho duy nhất một đức hạnh.</p>
+  <div class="filterbar" id="personFilters"></div>
+  <div class="people-grid" id="peopleGrid"></div>
+  <div class="note">Tiểu sử được tóm lược ở mức giới thiệu. Việc xếp một nhân vật vào một đức hạnh là cách diễn giải mang tính giáo dục; con người thực tế luôn phức tạp và có cả ưu điểm lẫn giới hạn.</div>
+</section>
+
+<section class="page" id="p3">
+  <h2 class="section-title">Tiêu chí nhận diện từng đức hạnh</h2>
+  <p class="lead">Các tiêu chí dưới đây là những biểu hiện có thể quan sát trong hành vi hằng ngày. Hãy dùng chúng để tự soi chiếu, không dùng để kết luận vội vàng về người khác.</p>
+  <div class="criteria-grid" id="criteriaGrid"></div>
+</section>
+
+<section class="page" id="p4">
+  <h2 class="section-title">Con đường rèn luyện</h2>
+  <p class="lead">Đức hạnh hình thành qua hành động nhỏ, đều đặn và có suy ngẫm. Chọn một việc vừa sức, thực hiện mỗi ngày và điều chỉnh khi cần.</p>
+  <div class="steps-grid" id="practiceGrid"></div>
+  <div class="section-head"><h3>Một lịch thực hành đơn giản</h3><span>7 NGÀY KHỞI ĐẦU</span></div>
+  <div class="panel"><ul>
+    <li><strong>Ngày 1 — Trong sạch:</strong> quan sát điều gì đang chi phối sự chú ý và lựa chọn của bạn.</li>
+    <li><strong>Ngày 2 — Tiết độ:</strong> đặt giới hạn lành mạnh cho một thói quen dễ quá đà.</li>
+    <li><strong>Ngày 3 — Bác ái:</strong> giúp một người bằng hành động cụ thể, không mong được đáp trả.</li>
+    <li><strong>Ngày 4 — Siêng năng:</strong> hoàn thành một nhiệm vụ quan trọng trước khi giải trí.</li>
+    <li><strong>Ngày 5 — Nhân hậu:</strong> chủ động lắng nghe và nói một lời tử tế.</li>
+    <li><strong>Ngày 6 — Nhẫn nại:</strong> dừng lại, hít thở và phản hồi bình tĩnh khi gặp điều trái ý.</li>
+    <li><strong>Ngày 7 — Khiêm nhường:</strong> xin góp ý và thừa nhận một điều bạn cần học thêm.</li>
+  </ul></div>
+</section>
+
+<section class="page" id="p5">
+  <h2 class="section-title">Bài tự đánh giá 7 đức hạnh</h2>
+  <p class="lead">Đọc từng tình huống và chọn mức độ giống với cách bạn thường hành xử trong vài tuần gần đây. Bài test có 21 câu, mỗi đức hạnh gồm 3 câu.</p>
+  <div class="quiz-intro">
+    <div class="panel">
+      <h3>Thang điểm</h3>
+      <p>1 — Hầu như không bao giờ · 2 — Hiếm khi · 3 — Thỉnh thoảng · 4 — Thường xuyên · 5 — Gần như luôn luôn</p>
+      <p style="font-size:12px;color:#a7a9ae">Kết quả là công cụ tự phản ánh, không phải chẩn đoán tâm lý, đánh giá khoa học hay kết luận về giá trị con người.</p>
+    </div>
+    <div class="quiz-progress"><span id="progress"></span></div>
+    <div id="quizQuestions" class="quiz-list"></div>
+    <div class="quiz-actions"><button class="primary" id="calculate">Xem kết quả</button><button class="secondary" id="reset">Làm lại</button></div>
+    <div class="result" id="result">
+      <div class="panel">
+        <div class="result-head"><div class="eyebrow">Your virtue profile</div><h3>Hồ sơ đức hạnh của bạn</h3><p style="color:#aaa;font-size:13px">Tỷ lệ điểm tự đánh giá theo từng nhóm</p></div>
+        <div id="scores"></div>
+        <p class="result-note" id="resultNote"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>SEVEN VIRTUES <strong>·</strong> HỌC ĐỂ HIỂU · RÈN ĐỂ TRƯỞNG THÀNH</footer>
+
+<script>
+const virtues=[
+{name:"Trong sạch",latin:"CHASTITY",icon:"✧",short:"Trong sáng trong ý định, biết tôn trọng bản thân và người khác; làm chủ ham muốn thay vì để ham muốn điều khiển.",meaning:"Trong sạch nhấn mạnh sự tự chủ, phẩm giá và tôn trọng trong các mối quan hệ. Trong cách hiểu rộng, đó là sự ngay thẳng trong ý định, không lợi dụng người khác và biết chịu trách nhiệm với lựa chọn của mình.",criteria:["Tôn trọng ranh giới và sự đồng thuận của người khác.","Không lợi dụng, ép buộc hoặc xem người khác như công cụ thỏa mãn nhu cầu.","Biết quản lý ham muốn và hành vi theo giá trị, trách nhiệm của mình.","Giữ sự chân thành, trong sáng trong lời nói và các mối quan hệ."],practice:["Xác định rõ giá trị và ranh giới cá nhân trong các mối quan hệ.","Tập dừng lại trước quyết định bốc đồng; tự hỏi hành động này có tôn trọng mình và người khác không.","Quản lý nội dung, môi trường và thói quen dễ khiến bạn mất kiểm soát.","Thực hành giao tiếp trung thực, tôn trọng sự đồng thuận và quyền riêng tư."]},
+{name:"Tiết độ",latin:"TEMPERANCE",icon:"⚖",short:"Giữ chừng mực, cân bằng nhu cầu và biết kiểm soát cảm xúc, lời nói, hành vi.",meaning:"Tiết độ là khả năng điều hòa ham muốn và tận hưởng một cách có trách nhiệm. Nó không đòi hỏi phủ nhận mọi niềm vui, mà hướng đến sự cân bằng để một nhu cầu không chi phối toàn bộ cuộc sống.",criteria:["Biết dừng đúng lúc trong ăn uống, mua sắm, giải trí và sử dụng thiết bị.","Không phản ứng thái quá khi tức giận, vui mừng hoặc thất vọng.","Cân bằng giữa học tập, công việc, nghỉ ngơi và các mối quan hệ.","Biết cân nhắc hậu quả trước khi hành động."],practice:["Đặt giới hạn thời gian cho mạng xã hội, trò chơi và giải trí.","Tập trì hoãn một ham muốn nhỏ để tăng khả năng tự chủ.","Duy trì giờ ngủ, ăn uống và vận động điều độ.","Khi cảm xúc mạnh, tạm dừng và hít thở trước khi trả lời."]},
+{name:"Bác ái",latin:"CHARITY",icon:"♡",short:"Yêu thương, sẻ chia và hành động vì lợi ích chính đáng của người khác, không chỉ vì lợi ích riêng.",meaning:"Bác ái là tình yêu thương được thể hiện bằng hành động cụ thể: quan tâm, giúp đỡ, tha thứ và bảo vệ phẩm giá con người. Bác ái không đồng nghĩa với chiều lòng tất cả; nó có thể đi cùng ranh giới và sự công bằng.",criteria:["Sẵn lòng giúp đỡ khi có khả năng và phù hợp.","Biết chia sẻ thời gian, kiến thức hoặc nguồn lực.","Không làm việc tốt chỉ để được khen thưởng hay nổi tiếng.","Tôn trọng phẩm giá và hoàn cảnh của người nhận sự giúp đỡ."],practice:["Mỗi tuần làm một việc giúp người khác mà không cần đăng lên mạng.","Lắng nghe trọn vẹn trước khi đưa lời khuyên.","Tham gia hoạt động thiện nguyện có trách nhiệm, tìm hiểu nhu cầu thật.","Tập tha thứ nhưng vẫn giữ ranh giới an toàn khi cần."]},
+{name:"Siêng năng",latin:"DILIGENCE",icon:"✦",short:"Chăm chỉ, có trách nhiệm, bền bỉ theo đuổi việc đúng và hoàn thành điều đã cam kết.",meaning:"Siêng năng là sự tận tâm và kiên trì trong công việc có ý nghĩa. Nó không phải làm việc không nghỉ, mà là biết ưu tiên, tập trung, hoàn thành trách nhiệm và duy trì nhịp độ bền vững.",criteria:["Chủ động bắt đầu công việc thay vì liên tục trì hoãn.","Hoàn thành nhiệm vụ đúng hạn hoặc báo sớm khi có trở ngại.","Kiên trì trước khó khăn và biết điều chỉnh phương pháp.","Làm việc có kế hoạch, tập trung và giữ chất lượng."],practice:["Chia mục tiêu lớn thành việc nhỏ có thời hạn rõ ràng.","Mỗi ngày chọn ba việc quan trọng nhất và làm việc khó trước.","Dùng khoảng tập trung 25–40 phút, nghỉ ngắn giữa các phiên.","Cuối ngày rà soát điều đã hoàn thành và điều cần cải thiện."]},
+{name:"Nhân hậu",latin:"KINDNESS",icon:"❀",short:"Tử tế, cảm thông, cư xử dịu dàng và không cố ý gây tổn thương cho người khác.",meaning:"Nhân hậu là thái độ quan tâm đến cảm xúc và hoàn cảnh của người khác. Nó thể hiện qua lời nói, sự lắng nghe, cách đối xử công bằng và những hành động nhỏ khiến môi trường sống trở nên an toàn, dễ chịu hơn.",criteria:["Nói năng tôn trọng, không chế giễu hay hạ nhục người khác.","Biết đặt mình vào hoàn cảnh của người đang gặp khó khăn.","Đối xử tử tế cả khi không có lợi ích trực tiếp.","Góp ý thẳng thắn nhưng không cố tình làm tổn thương."],practice:["Mỗi ngày chủ động hỏi thăm hoặc giúp một người một việc nhỏ.","Tập lắng nghe mà không ngắt lời hay phán xét ngay.","Khi góp ý, nói về hành vi cụ thể thay vì công kích con người.","Không tham gia bắt nạt, lan truyền tin đồn hoặc bình luận ác ý."]},
+{name:"Nhẫn nại",latin:"PATIENCE",icon:"⌛",short:"Bình tĩnh trước thử thách, chịu được sự chậm trễ và phản hồi có suy nghĩ thay vì nóng vội.",meaning:"Nhẫn nại là khả năng giữ bình tĩnh và bền chí khi kết quả chưa đến. Nhẫn nại không có nghĩa là cam chịu bất công hay ở lại trong tình huống nguy hiểm; đôi khi kiên nhẫn là chờ đúng lúc, đôi khi là hành động để thay đổi hoàn cảnh.",criteria:["Không dễ nổi nóng khi phải chờ đợi hoặc gặp sai sót.","Có thể tiếp tục nỗ lực khi tiến bộ chậm.","Biết lắng nghe quan điểm khác mà không vội phản bác.","Phân biệt được điều cần kiên trì và điều cần thay đổi."],practice:["Dừng 10 giây và thở chậm trước khi phản ứng khi tức giận.","Chia quá trình dài thành các mốc nhỏ để nhìn thấy tiến bộ.","Tập một hoạt động cần sự kiên nhẫn như đọc sách, trồng cây hoặc học kỹ năng.","Khi gặp trở ngại, viết ra điều có thể kiểm soát và bước tiếp theo."]},
+{name:"Khiêm nhường",latin:"HUMILITY",icon:"◇",short:"Nhận thức đúng về bản thân, biết học hỏi, thừa nhận sai lầm và tôn trọng giá trị của người khác.",meaning:"Khiêm nhường không phải tự hạ thấp mình. Đó là nhìn nhận bản thân chân thực: biết điểm mạnh nhưng không kiêu ngạo, biết giới hạn nhưng không tự ti, và luôn sẵn lòng học hỏi.",criteria:["Sẵn sàng nhận lỗi và sửa sai khi có bằng chứng.","Biết ghi nhận đóng góp của người khác.","Không khoe khoang hoặc xem thường người có ít điều kiện hơn.","Tiếp nhận góp ý với tinh thần cầu thị, đồng thời biết bảo vệ quan điểm có căn cứ."],practice:["Mỗi tuần xin một lời góp ý cụ thể từ người đáng tin cậy.","Khi thành công, ghi nhận những người đã hỗ trợ mình.","Tập nói “tôi chưa biết” và chủ động tìm hiểu.","Viết lại một sai lầm, bài học và hành động sửa chữa thay vì chỉ tự trách."]}
+];
+
+const people=[
+["Trong sạch","Joan of Arc","1412–1431","Nữ anh hùng Pháp trong Chiến tranh Trăm Năm. Bà được biết đến với niềm tin tôn giáo mạnh mẽ, đời sống kỷ luật và sự kiên định với lý tưởng cá nhân.","https://commons.wikimedia.org/wiki/Special:FilePath/JoanOfArcLarge.jpeg","https://commons.wikimedia.org/wiki/File:JoanOfArcLarge.jpeg"],
+["Tiết độ","Marcus Aurelius","121–180","Hoàng đế La Mã và triết gia Khắc kỷ. Trong tác phẩm Suy tưởng, ông tự nhắc mình sống có kỷ luật, tiết chế ham muốn và sử dụng quyền lực một cách có trách nhiệm.","https://commons.wikimedia.org/wiki/Special:FilePath/Marcus_Aurelius_(bust).jpg","https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_(bust).jpg"],
+["Bác ái","Mother Teresa","1910–1997","Nữ tu Công giáo gốc Albania hoạt động tại Ấn Độ, sáng lập Dòng Thừa sai Bác ái. Bà dành phần lớn cuộc đời chăm sóc người nghèo, người bệnh và người hấp hối; di sản của bà cũng có những đánh giá và tranh luận khác nhau.","https://commons.wikimedia.org/wiki/Special:FilePath/Mother_Teresa.jpg","https://commons.wikimedia.org/wiki/File:Mother_Teresa.jpg"],
+["Siêng năng","Marie Curie","1867–1934","Nhà vật lý và hóa học gốc Ba Lan làm việc tại Pháp. Bà tiên phong nghiên cứu phóng xạ, là người phụ nữ đầu tiên nhận Nobel và người đầu tiên nhận Nobel ở hai lĩnh vực khoa học khác nhau.","https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Marie_Curie.jpg","https://commons.wikimedia.org/wiki/File:Portrait_of_Marie_Curie.jpg"],
+["Nhân hậu","Fred Rogers","1928–2003","Người dẫn chương trình truyền hình Mỹ, tạo nên Mister Rogers’ Neighborhood. Ông nổi tiếng với cách trò chuyện tôn trọng trẻ em, khuyến khích lòng tốt và khả năng gọi tên cảm xúc.","https://commons.wikimedia.org/wiki/Special:FilePath/Fred-Rogers_1988.jpg","https://commons.wikimedia.org/wiki/File:Fred-Rogers_1988.jpg"],
+["Nhẫn nại","Nelson Mandela","1918–2013","Nhà lãnh đạo chống apartheid và tổng thống da đen đầu tiên của Nam Phi. Sau 27 năm tù, ông tham gia thúc đẩy chuyển đổi chính trị và hòa giải dân tộc.","https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Mandela_1994.jpg","https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"],
+["Khiêm nhường","A. P. J. Abdul Kalam","1931–2015","Nhà khoa học hàng không vũ trụ và tổng thống thứ 11 của Ấn Độ. Ông được yêu mến bởi lối sống giản dị, sự gần gũi với học sinh và tinh thần khuyến khích học tập.","https://commons.wikimedia.org/wiki/Special:FilePath/A._P._J._Abdul_Kalam.jpg","https://commons.wikimedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg"]
+];
+
+const questions=[
+["Trong sạch","Tôi tôn trọng ranh giới, quyền riêng tư và sự đồng thuận của người khác."],
+["Trong sạch","Tôi cân nhắc giá trị và hậu quả trước khi làm điều bị ham muốn nhất thời thúc đẩy."],
+["Trong sạch","Tôi cố gắng thành thật, không lợi dụng cảm xúc hay lòng tin của người khác."],
+["Tiết độ","Tôi biết dừng việc giải trí, ăn uống hoặc mua sắm khi đã đủ."],
+["Tiết độ","Khi cảm xúc mạnh, tôi thường bình tĩnh lại trước khi phản hồi."],
+["Tiết độ","Tôi giữ được sự cân bằng tương đối giữa công việc, nghỉ ngơi và các nhu cầu cá nhân."],
+["Bác ái","Tôi sẵn lòng giúp đỡ người khác khi có khả năng, kể cả khi không được ghi nhận."],
+["Bác ái","Tôi quan tâm đến nhu cầu thật của người nhận thay vì áp đặt cách giúp của mình."],
+["Bác ái","Tôi có thể tha thứ hoặc tìm cách hóa giải mâu thuẫn khi điều đó an toàn và phù hợp."],
+["Siêng năng","Tôi chủ động bắt tay vào việc quan trọng thay vì trì hoãn kéo dài."],
+["Siêng năng","Tôi cố gắng hoàn thành cam kết và chịu trách nhiệm khi mắc lỗi."],
+["Siêng năng","Khi gặp khó, tôi thử điều chỉnh phương pháp thay vì bỏ cuộc ngay."],
+["Nhân hậu","Tôi chọn lời nói tôn trọng, kể cả khi bất đồng với ai đó."],
+["Nhân hậu","Tôi cố gắng hiểu cảm xúc và hoàn cảnh trước khi đánh giá người khác."],
+["Nhân hậu","Tôi không tham gia chế giễu, bắt nạt hoặc lan truyền chuyện gây tổn thương."],
+["Nhẫn nại","Tôi giữ bình tĩnh khi phải chờ đợi hoặc khi người khác mắc lỗi."],
+["Nhẫn nại","Tôi có thể kiên trì với mục tiêu dài hạn dù kết quả đến chậm."],
+["Nhẫn nại","Tôi lắng nghe quan điểm khác trước khi kết luận hoặc phản bác."],
+["Khiêm nhường","Tôi sẵn sàng thừa nhận mình sai khi có lý do xác đáng."],
+["Khiêm nhường","Tôi ghi nhận đóng góp của người khác thay vì nhận hết công lao."],
+["Khiêm nhường","Tôi chủ động học hỏi và tiếp nhận góp ý mà không xem đó là sự xúc phạm."]
+];
+
+const virtueCards=document.getElementById('virtueCards');
+virtues.forEach((v,i)=>{virtueCards.insertAdjacentHTML('beforeend',`<article class="virtue-card" onclick="showPage('p3')"><div class="num">0${i+1}</div><div class="symbol">${v.icon}</div><h3>${v.name}</h3><div class="latin">${v.latin}</div><p>${v.short}</p></article>`)});
+
+const filters=document.getElementById('personFilters');
+const personGrid=document.getElementById('peopleGrid');
+function renderPeople(filter='Tất cả'){
+ filters.innerHTML='';
+ ['Tất cả',...virtues.map(v=>v.name)].forEach(name=>{let b=document.createElement('button');b.textContent=name;b.className=(name===filter?'active':'');b.onclick=()=>renderPeople(name);filters.appendChild(b)});
+ personGrid.innerHTML='';
+ people.filter(p=>filter==='Tất cả'||p[0]===filter).forEach(p=>{let a=document.createElement('article');a.className='person';a.innerHTML=`<div class="virtue-tag">${p[0].toUpperCase()}</div><img class="person-photo" src="${p[4]}" alt="Hình ảnh ${p[1]}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\'person-photo image-fallback\'>Không tải được ảnh. Hãy kiểm tra kết nối Internet.</div>'"><h3>${p[1]}</h3><p class="life">${p[2]}</p><p>${p[3]}</p>`;personGrid.appendChild(a)});
+}
+renderPeople();
+
+const criteriaGrid=document.getElementById('criteriaGrid');
+virtues.forEach((v,i)=>{criteriaGrid.insertAdjacentHTML('beforeend',`<article class="criterion"><h3>${v.icon} ${v.name}</h3><ul>${v.criteria.map(x=>`<li>${x}</li>`).join('')}</ul></article>`)});
+const practiceGrid=document.getElementById('practiceGrid');
+virtues.forEach((v,i)=>{practiceGrid.insertAdjacentHTML('beforeend',`<article class="step"><div class="n">0${i+1}</div><div><h3>${v.name}</h3><p>${v.practice.join(' ')}</p></div></article>`)});
+
+const quiz=document.getElementById('quizQuestions');
+questions.forEach((q,i)=>{let div=document.createElement('article');div.className='question';div.innerHTML=`<h3>${i+1}. ${q[1]}</h3><div class="answers">${['1 · Hầu như không','2 · Hiếm khi','3 · Đôi khi','4 · Thường xuyên','5 · Gần như luôn'].map((a,n)=>`<label><input type="radio" name="q${i}" value="${n+1}">${a}</label>`).join('')}</div>`;quiz.appendChild(div)});
+const progress=document.getElementById('progress');
+quiz.addEventListener('change',()=>{let count=questions.filter((q,i)=>document.querySelector(`input[name="q${i}"]:checked`)).length;progress.style.width=(count/questions.length*100)+'%'});
+document.getElementById('calculate').onclick=()=>{
+ let missing=questions.findIndex((q,i)=>!document.querySelector(`input[name="q${i}"]:checked`));
+ if(missing!==-1){alert(`Bạn hãy trả lời câu ${missing+1} trước khi xem kết quả.`);document.querySelectorAll('.question')[missing].scrollIntoView({behavior:'smooth',block:'center'});return}
+ let scores=virtues.map(v=>{let indices=questions.map((q,i)=>q[0]===v.name?i:-1).filter(i=>i>=0);let sum=indices.reduce((s,i)=>s+Number(document.querySelector(`input[name="q${i}"]:checked`).value),0);return {name:v.name,score:Math.round(sum/(indices.length*5)*100),raw:sum}});
+ document.getElementById('scores').innerHTML=scores.map(s=>`<div class="score-row"><span>${s.name}</span><div class="bar"><span style="width:${s.score}%"></span></div><b>${s.score}%</b></div>`).join('');
+ let high=[...scores].sort((a,b)=>b.score-a.score).slice(0,2);
+ let low=[...scores].sort((a,b)=>a.score-b.score)[0];
+ document.getElementById('resultNote').textContent=`Hai nhóm có điểm tự đánh giá cao nhất hiện tại là ${high[0].name} và ${high[1].name}. Nhóm bạn có thể ưu tiên rèn luyện thêm là ${low.name}. Đây chỉ là phản ánh từ câu trả lời của bạn ở thời điểm làm bài; điểm thấp không có nghĩa bạn thiếu phẩm chất đó, và điểm cao cũng không có nghĩa bạn đã hoàn thiện.`;
+ document.getElementById('result').classList.add('show');document.getElementById('result').scrollIntoView({behavior:'smooth',block:'start'});
+};
+document.getElementById('reset').onclick=()=>{document.querySelectorAll('#quizQuestions input').forEach(x=>x.checked=false);progress.style.width='0';document.getElementById('result').classList.remove('show')};
+
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.menu button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.menu button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+</script>
+</body>
+</html>
